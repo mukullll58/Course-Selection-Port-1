@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Selection Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <h1>Course Selection Portal</h1>
+        <p class="subtitle">For B.Tech 1st Year Students — Choose your elective course</p>
+    </header>
+
+
+    <nav class="navbar">
+        <div class="nav-wrap">
+            <span class="logo-text">CSP - Course Selection Portal</span>
+            <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#courses" class="nav-link">Courses</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="home-section">
+        <div class="home-inner">
+            <h2>Welcome to Course Selection</h2>
+            <p>This portal is made for students to view available elective courses and select one for the current semester. Scroll down to see the course list.</p>
+            <a href="#courses" class="btn-home">View Courses</a>
+        </div>
+    </section>
+    <section id="courses" class="courses-section">
+        <div class="container">
+            <h2 class="section-title">Available Courses</h2>
+            <p class="section-desc">Click "Select Course" on any card. Only one course can be selected at a time.</p>
+
+            <div class="course-grid" id="courseGrid"></div>
+
+            <div class="selection-box" id="selectionBox">
+                <h3>Your Selected Course</h3>
+                <p id="selectionText"></p>
+            </div>
+
+            <p class="success-msg" id="successMsg">Course selected successfully!</p>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About This Portal</h2>
+            <div class="about-box">
+                <p>This website is a mini project submitted for the Web Technology subject (Semester 2). It helps B.Tech students browse elective courses and register their choice online.</p>
+                <p>Technologies used: HTML, CSS and JavaScript only.</p>
+                <h3>What this portal does:</h3>
+                <ul>
+                    <li>Displays course details in card layout</li>
+                    <li>Lets user select one course with highlight effect</li>
+                    <li>Works on mobile and desktop (responsive design)</li>
+                    <li>Simple navigation with smooth scroll</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <p class="section-desc">For any query related to course registration, contact the department office.</p>
+            <div class="contact-row">
+                <div class="contact-details">
+                    <p><strong>Email:</strong> cse.dept@college.sau.in</p>
+                    <p><strong>Phone:</strong> +91-987XXXXXX</p>
+                    <p><strong>Office:</strong> CSE Block, Room 004</p>
+                    <p><strong>Timing:</strong> Mon–Fri, 10 AM to 4 PM</p>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <label>Name</label>
+                    <input type="text" id="studentName" placeholder="Your name" required>
+                    <label>Email</label>
+                    <input type="email" id="studentEmail" placeholder="your.email@college.edu" required>
+                    <label>Message</label>
+                    <textarea id="studentMsg" rows="4" placeholder="Write your message..." required></textarea>
+                    <button type="submit" class="btn-submit">Send</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-block">
+                <h4>Course Selection Portal</h4>
+                <p>Web Development Project<br>B.Tech CSE</p>
+            </div>
+            <div class="footer-block">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-block">
+                <h4>Student Info</h4>
+                <p>Name: </p>
+                <p>Roll No: </p>
+                <p>College: South Asian University</p>
+            </div>
+        </div>
+        <div class="footer-copy">
+            <p>&copy; 2026 Course Selection Portal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

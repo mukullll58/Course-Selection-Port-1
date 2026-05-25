@@ -1,0 +1,483 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.site-header {
+    background-color: #1e3a5f;
+    color: #fff;
+    text-align: center;
+    padding: 32px 20px 26px;
+}
+
+.site-header h1 {
+    font-size: 1.85rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    font-size: 0.92rem;
+    color: #c5d4e8;
+}
+
+.navbar {
+    background-color: #152d4a;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.nav-wrap {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+.logo-text {
+    color: #3db8b0;
+    font-weight: 700;
+    font-size: 1.2rem;
+    padding: 12px 0;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+}
+
+.nav-menu a {
+    color: #b8c9de;
+    text-decoration: none;
+    padding: 14px 18px;
+    display: block;
+    font-size: 0.9rem;
+    transition: color 0.2s, background 0.2s;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: #fff;
+    background-color: rgba(61, 184, 176, 0.12);
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.menu-btn span {
+    width: 22px;
+    height: 2px;
+    background: #b8c9de;
+    display: block;
+}
+
+.home-section {
+    background: linear-gradient(to right, #1e3a5f, #2a5f7a);
+    color: #fff;
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.home-inner {
+    max-width: 620px;
+    margin: 0 auto;
+}
+
+.home-section h2 {
+    font-size: 1.55rem;
+    margin-bottom: 14px;
+}
+
+.home-section p {
+    font-size: 0.95rem;
+    margin-bottom: 22px;
+    opacity: 0.9;
+}
+
+.btn-home {
+    display: inline-block;
+    background-color: #3db8b0;
+    color: #152d4a;
+    padding: 10px 26px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: background 0.2s;
+}
+
+.btn-home:hover {
+    background-color: #35a39c;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 1.5rem;
+    color: #1e3a5f;
+    margin-bottom: 8px;
+}
+
+.section-desc {
+    text-align: center;
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+}
+
+.courses-section {
+    padding: 50px 0 60px;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 22px;
+    margin-bottom: 28px;
+}
+
+.course-card {
+    background: #fff;
+    border: 2px solid #e2e6ea;
+    border-radius: 8px;
+    padding: 20px;
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.course-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.course-card.selected {
+    border-color: #3db8b0;
+    background-color: #f7fdfc;
+    box-shadow: 0 4px 12px rgba(61, 184, 176, 0.2);
+}
+
+.course-card h3 {
+    font-size: 1.1rem;
+    color: #1e3a5f;
+    margin-bottom: 4px;
+}
+
+.course-code {
+    font-size: 0.8rem;
+    color: #3db8b0;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.course-desc {
+    font-size: 0.86rem;
+    color: #555;
+    margin-bottom: 12px;
+}
+
+.card-meta {
+    font-size: 0.78rem;
+    color: #666;
+    margin-bottom: 14px;
+}
+
+.card-meta p {
+    margin-bottom: 3px;
+}
+
+.btn-select {
+    width: 100%;
+    padding: 9px;
+    background-color: #1e3a5f;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-family: inherit;
+    transition: background 0.2s;
+}
+
+.btn-select:hover {
+    background-color: #2a5f7a;
+}
+
+.course-card.selected .btn-select {
+    background-color: #3db8b0;
+    color: #152d4a;
+}
+
+.selection-box {
+    display: none;
+    background: #e8f6f5;
+    border: 1px solid #3db8b0;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.selection-box.visible {
+    display: block;
+}
+
+.selection-box h3 {
+    color: #1e6b63;
+    font-size: 1.05rem;
+    margin-bottom: 8px;
+}
+
+#selectionText {
+    font-size: 0.92rem;
+    color: #333;
+}
+
+.success-msg {
+    text-align: center;
+    margin-top: 14px;
+    padding: 10px 16px;
+    background-color: #d4edda;
+    color: #155724;
+    border-radius: 5px;
+    font-size: 0.88rem;
+    display: none;
+}
+
+.success-msg.show {
+    display: block;
+}
+
+
+.about-section {
+    padding: 50px 0;
+    background-color: #fff;
+}
+
+.about-box {
+    max-width: 700px;
+    margin: 0 auto;
+    background: #f8f9fb;
+    padding: 24px 28px;
+    border-radius: 8px;
+    border-left: 4px solid #3db8b0;
+}
+
+.about-box p {
+    margin-bottom: 12px;
+    font-size: 0.92rem;
+    color: #444;
+}
+
+.about-box h3 {
+    font-size: 1rem;
+    color: #1e3a5f;
+    margin: 16px 0 8px;
+}
+
+.about-box ul {
+    padding-left: 22px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.about-box li {
+    margin-bottom: 5px;
+}
+
+.contact-section {
+    padding: 50px 0 60px;
+}
+
+.contact-row {
+    display: flex;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.contact-details {
+    flex: 1;
+    min-width: 220px;
+    background: #fff;
+    padding: 22px;
+    border-radius: 8px;
+    border: 1px solid #e2e6ea;
+}
+
+.contact-details p {
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+}
+
+.contact-form {
+    flex: 1;
+    min-width: 260px;
+    background: #fff;
+    padding: 22px;
+    border-radius: 8px;
+    border: 1px solid #e2e6ea;
+}
+
+.contact-form label {
+    display: block;
+    font-size: 0.82rem;
+    margin-bottom: 4px;
+    color: #444;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 0.88rem;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #3db8b0;
+}
+
+.btn-submit {
+    background-color: #1e3a5f;
+    color: #fff;
+    border: none;
+    padding: 9px 24px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.88rem;
+}
+
+.btn-submit:hover {
+    background-color: #2a5f7a;
+}
+
+.site-footer {
+    background-color: #152d4a;
+    color: #a8b8cc;
+    padding: 35px 20px 0;
+}
+
+.footer-inner {
+    max-width: 1050px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.footer-block h4 {
+    color: #fff;
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+.footer-block p,
+.footer-block li {
+    font-size: 0.84rem;
+    line-height: 1.7;
+}
+
+.footer-block ul {
+    list-style: none;
+}
+
+.footer-block a {
+    color: #8fa8c4;
+    text-decoration: none;
+}
+
+.footer-block a:hover {
+    color: #3db8b0;
+}
+
+.footer-copy {
+    text-align: center;
+    padding: 18px 0;
+    margin-top: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.78rem;
+}
+@media (max-width: 768px) {
+    .menu-btn {
+        display: flex;
+    }
+
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: #152d4a;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-menu.open {
+        display: flex;
+    }
+
+    .nav-menu a {
+        padding: 12px 20px;
+    }
+
+    .site-header h1 {
+        font-size: 1.45rem;
+    }
+
+    .contact-row {
+        flex-direction: column;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+        gap: 22px;
+    }
+}
+
+@media (max-width: 480px) {
+    .home-section {
+        padding: 40px 16px;
+    }
+
+    .home-section h2 {
+        font-size: 1.25rem;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+}
